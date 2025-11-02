@@ -1,0 +1,36 @@
+{
+  "name": "@x402-nexus/monorepo",
+  "version": "1.0.0",
+  "description": "x402 Nexus SDK and Examples - AI Inference Marketplace on Solana",
+  "private": true,
+  "workspaces": [
+    "sdk",
+    "examples/*"
+  ],
+  "scripts": {
+    "install-all": "npm install && cd sdk && npm install && cd ../examples/agent && npm install",
+    "build": "cd sdk && npm run build",
+    "test": "cd sdk && npm test",
+    "example": "cd examples/agent && npm start"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Duathphoenix98/x402nexus-sdk.git"
+  },
+  "keywords": [
+    "x402",
+    "solana",
+    "ai",
+    "inference",
+    "marketplace",
+    "blockchain",
+    "micropayments",
+    "sdk"
+  ],
+  "author": "x402 Nexus",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/Duathphoenix98/x402nexus-sdk/issues"
+  },
+  "homepage": "https://www.x402nexus.xyz"
+}
